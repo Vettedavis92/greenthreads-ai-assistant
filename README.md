@@ -61,7 +61,7 @@ The following six knowledge files were uploaded to the ChatGPT project:
 | GT_Portland_Store_Daily_s10.csv | Historical store performance and demand patterns |
 | GT_Ops_Inbound_Shipments - GT_Ops_Inbound_Shipments (1).pdf | Historical purchase orders and supplier delivery performance |
 
-The original course materials are retained in the ChatGPT project. They are listed here rather than publicly distributed without confirmed permission.
+All six knowledge files are included in this repository and were uploaded to the ChatGPT project to support the assistant's analysis and testing.
 
 ## 3. Original Guardrails
 

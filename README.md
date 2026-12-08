@@ -1,3 +1,42 @@
+# GreenThreads | AI Integration Portfolio
+
+**Anchervette Davis**  
+Business Administration – AI Concentration  
+AI Integration in Business I (AI.205)  
+Operations & Supply Chain
+
+## About Me
+
+I am a Business Administration student with a concentration in Artificial Intelligence. My goal is to use AI responsibly to improve business operations, reduce manual workloads, and support evidence-based decisions.
+
+## Executive Recommendation
+
+I recommend AI-assisted shipment monitoring to protect the opening of GreenThreads Denver Store #13. My analysis identified $54,900 in opening inventory associated with two high-risk products, representing 49.9% of the opening inventory budget.
+
+## Portfolio Guide
+
+- HW#1: Functional Brief – Operations and Supply Chain
+- HW#2: Document Intelligence and Synthesis Brief
+- HW#3: Data Analysis and Executive Recommendation
+- HW#4: Custom AI Assistant, Testing, and Guardrails
+- HW#5: Executive Brief and Portfolio
+
+## Skills Demonstrated
+
+- Business workflow analysis
+- Supply chain and inventory analysis
+- Data visualization
+- AI prompt engineering
+- AI assistant development and testing
+- Data verification and responsible AI governance
+- Executive communication and decision-making
+
+## Custom AI Assistant Documentation
+
+The following sections contain my original assistant documentation, supporting evidence, testing results, and guardrails.
+
+---
+
 
 # GreenThreads Operations & Supply Chain AI Assistant
 

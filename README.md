@@ -15,11 +15,15 @@ I recommend AI-assisted shipment monitoring to protect the opening of GreenThrea
 
 ## Portfolio Guide
 
-- HW#1: Functional Brief – Operations and Supply Chain
-- HW#2: Document Intelligence and Synthesis Brief
-- HW#3: Data Analysis and Executive Recommendation
-- HW#4: Custom AI Assistant, Testing, and Guardrails
+- [HW#1: Functional Brief](AI%20Integration%20Executive%20Brief%20-%20GreenThreads%20Operations%20%281%29.pdf)
+- [HW#2: Document Intelligence](GreenThreads_Synthesis_Brief.docx)
+- [HW#3: Data Analysis](GreenThreads_HW3_Executive_Recommendation.pdf)
+- [HW#4: Custom AI Assistant](Building%20Your%20Custom%20AI%20Assistant%20%E2%80%93%20Anchervette%20Davis..pdf)
+  - [Assistant Instructions](assistant_instructions.md)
+  - [Testing Results](test_results.md)
+  - [Break Testing and Guardrails](break_testing.md)
 - HW#5: Executive Brief and Portfolio
+
 
 ## Skills Demonstrated
 

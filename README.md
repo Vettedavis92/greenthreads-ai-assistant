@@ -22,7 +22,7 @@ I recommend AI-assisted shipment monitoring to protect the opening of GreenThrea
   - [Assistant Instructions](assistant_instructions.md)
   - [Testing Results](test_results.md)
   - [Break Testing and Guardrails](break_testing.md)
-- HW#5: Executive Brief and Portfolio
+- [HW#5: Executive Brief and Portfolio](https://docs.google.com/document/d/1TBpIHvxoFG-BbzwAcsJ8fiLHzg3Hmwo0-KDOYrf5p3k/edit?usp=sharing)
 
 
 ## Skills Demonstrated
